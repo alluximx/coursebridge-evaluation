@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Alluxi CourseBridge | LMS evaluation demo</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="coursebridge.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <div class="brand">Alluxi <span>CourseBridge</span></div>
+    <p>LMS evaluation demo · fictional data</p>
+  </header>
+  <div class="layout">
+    <nav aria-label="Demo role">
+      <h2>Switch demo role</h2>
+      <button type="button" data-role="teacher">Teacher</button>
+      <button type="button" data-role="primary">Grades K–2</button>
+      <button type="button" data-role="secondary">Grades 9–12</button>
+      <button type="button" data-role="guardian">Guardian</button>
+      <button type="button" data-role="admin">Administrator</button>
+    </nav>
+    <main id="main" tabindex="-1">
+      <div id="workspace"></div>
+      <p id="status" role="status"></p>
+    </main>
+  </div>
+  <footer>
+    <p>Changes are stored on this browser. Use fictional information only.</p>
+    <button type="button" id="reset">Reset demo data</button>
+  </footer>
+</body>
+</html>
