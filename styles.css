@@ -43,9 +43,16 @@ dd { margin: 0 0 .5rem; }
 .note { color: #394e5d; }
 #status { min-height: 1.6rem; font-weight: 700; }
 output { display: block; white-space: pre-wrap; overflow-wrap: anywhere; }
+table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+caption { text-align: left; font-weight: 650; margin-bottom: .4rem; }
+th, td { text-align: left; padding: .45rem .35rem; border-bottom: 1px solid #b7c7d1; overflow-wrap: anywhere; }
 @media (max-width: 48rem) {
   .layout { grid-template-columns: 1fr; gap: .65rem; }
   nav { display: flex; flex-wrap: wrap; gap: .45rem; }
   nav h2 { flex-basis: 100%; margin: 0; }
   nav button { display: inline-block; width: auto; margin: 0; }
+}
+@media (max-width: 26rem) {
+  .layout { padding: .65rem; }
+  th, td { padding: .35rem .15rem; }
 }
